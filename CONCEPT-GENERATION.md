@@ -19,6 +19,8 @@ Table 1: List of all identified functions
 
 
 #4.3 Subsystems Identified
+
+
 1.Detect/ Identify object
 2. Pick object 
 3. Move to object
