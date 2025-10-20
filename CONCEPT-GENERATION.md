@@ -8,11 +8,9 @@ Table 1: List of all identified functions
 <img width="424" height="318" alt="Screenshot 2025-10-20 160927" src="https://github.com/user-attachments/assets/7001e00f-d2c7-4f11-aa54-2f427c38bee6" />
 
 
-#4.2 Function tree 
+#4.2 Function tree
+![WhatsApp Image 2025-10-20 at 8 20 34 PM](https://github.com/user-attachments/assets/c57031a4-caaa-42f0-b4c5-c3d1d2a7dbc2)
 
-
-
-<img width="1024" height="1024" alt="Gemini_Generated_Image_zdksonzdksonzdks" src="https://github.com/user-attachments/assets/dcd7fd63-e167-425f-a709-0f16229e1b29" />
 
 
 
