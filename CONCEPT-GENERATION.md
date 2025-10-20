@@ -22,10 +22,25 @@ Table 1: List of all identified functions
 
 
 1.Detect/ Identify object
+
+
+
 2. Pick object 
+
+
+
 3. Move to object
+
+
+
 4. Move to destination 
+
+
+
 5. Place Object
+
+
+
 6. Controls 
 
 #4.4 Establishing Means- Morphological Chart 
@@ -61,6 +76,8 @@ Table 1: List of all identified functions
 ##4.5.6
 
 ![WhatsApp Image 2025-10-20 at 5 52 31 PM (5)](https://github.com/user-attachments/assets/e851f68d-5b68-4ebb-80dc-4b2d51738364)
+
+
 
 
 
