@@ -15,6 +15,9 @@ Table 1: List of all identified functions
 <img width="1024" height="1024" alt="Gemini_Generated_Image_zdksonzdksonzdks" src="https://github.com/user-attachments/assets/dcd7fd63-e167-425f-a709-0f16229e1b29" />
 
 
+
+
+
 #4.3 Subsystems Identified
 1.Detect/ Identify object
 2. Pick object 
@@ -28,5 +31,36 @@ Table 1: List of all identified functions
 
 
 <img width="1200" height="571" alt="Screenshot 2025-10-20 173030" src="https://github.com/user-attachments/assets/6591eb44-f9a2-4de5-b417-2d61aafa1fda" />
+
+#4.5 Concept Generation 
+##4.5.1 CONCEPT 1 
+
+
+![WhatsApp Image 2025-10-20 at 5 52 31 PM](https://github.com/user-attachments/assets/65f805c5-bad1-4b4c-952d-6e2dfc601771)
+
+##4.5.2 CONCEPT 2
+
+
+![WhatsApp Image 2025-10-20 at 5 52 31 PM (1)](https://github.com/user-attachments/assets/5816b213-e7a1-458f-9cfd-7645a7502378)
+
+##4.5.3
+
+![WhatsApp Image 2025-10-20 at 5 52 31 PM (2)](https://github.com/user-attachments/assets/08272a72-9903-41c5-b108-e42a639ea591)
+
+##4.5.4
+
+![WhatsApp Image 2025-10-20 at 5 52 31 PM (3)](https://github.com/user-attachments/assets/00a44ef3-6806-4587-b3a4-06a85354ec81)
+
+
+##4.5.5
+
+![WhatsApp Image 2025-10-20 at 5 52 31 PM (4)](https://github.com/user-attachments/assets/faeed66b-ad38-41d7-8699-f841cd589285)
+
+##4.5.6
+
+![WhatsApp Image 2025-10-20 at 5 52 31 PM (5)](https://github.com/user-attachments/assets/e851f68d-5b68-4ebb-80dc-4b2d51738364)
+
+
+
 
 
